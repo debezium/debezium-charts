@@ -2,6 +2,14 @@ apiVersion: v1
 entries:
   debezium-operator:
   - apiVersion: v2
+    appVersion: 3.8.0-beta1
+    created: "2026-12-08T12:18:42.621244722Z"
+    digest: a34878a7588a32082c3796f99d165273a1b35f9bf6b8d76799c1edd8d5da7daf
+    name: debezium-operator
+    urls:
+    - https://github.com/debezium/debezium-operator/releases/download/v3.8.0.Beta1/debezium-operator-3.8.0-beta1.tgz
+    version: 3.8.0-beta1
+  - apiVersion: v2
     appVersion: 3.8.0-alpha2
     created: "2026-11-19T13:12:58.318086794Z"
     digest: 8b69b020f70eb81db3b92f3da8a56e895b06e046afa165e12935125ea2c91f2f
@@ -506,6 +514,30 @@ entries:
     - https://github.com/debezium/debezium-operator-manifests/releases/download/debezium-operator-2.5.1-final/debezium-operator-2.5.1-final.tgz
     version: 2.5.1-final
   debezium-platform:
+  - apiVersion: v2
+    appVersion: 3.8.0-beta1
+    created: "2026-12-08T12:18:43.327200158Z"
+    dependencies:
+    - condition: debezium-operator.enabled
+      name: debezium-operator
+      repository: https://charts.debezium.io
+      version: 3.8.0-beta1
+    - condition: database.enabled
+      name: database
+      repository: ""
+      version: 3.8.0-beta1
+    description: Debezium Platform
+    digest: c237d32d57ae2852eff2bf6e01e51ea3254292eac82a0aaad8ad2f2f4a839b0b
+    home: https://github.com/debezium/debezium-platform
+    keywords:
+    - debezium
+    - cdc
+    name: debezium-platform
+    sources:
+    - https://github.com/debezium/debezium-platform
+    urls:
+    - https://github.com/debezium/debezium-platform/releases/download/v3.8.0.Beta1/debezium-platform-3.8.0-beta1.tgz
+    version: 3.8.0-beta1
   - apiVersion: v2
     appVersion: 3.8.0-alpha2
     created: "2026-11-19T13:12:58.933117299Z"
@@ -1675,4 +1707,4 @@ entries:
     urls:
     - https://github.com/debezium/debezium-platform/releases/download/v3.1.0.Beta1/debezium-platform-3.1.0-beta1.tgz
     version: 3.1.0-beta1
-generated: "2026-11-19T13:12:58.929169477Z"
+generated: "2026-12-08T12:18:43.322907531Z"
